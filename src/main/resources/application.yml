@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: demo5
+  datasource:
+    url: jdbc:mysql://localhost:3306/springbootdata?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+
+
+  # Thymeleaf 配置（使用默认模板路径）
+  thymeleaf:
+    encoding: UTF-8
+    # prefix 和 suffix 无需配置，默认即可
+    cache: false   # 开发时关闭缓存，方便调试
+
+server:
+  port: 3838
+
+# MyBatis-Plus 配置
+mybatis-plus:
+  mapper-locations: classpath*:mybatis/*.xml
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl   # 控制台打印 SQL
+    map-underscore-to-camel-case: true
